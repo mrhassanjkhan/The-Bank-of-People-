@@ -1,0 +1,14 @@
+# Bank of People roadmap
+- [x] Customer side: PIN sign-in, home, AI assistant (EN/Urdu) with approvals, privacy & activity log
+- [x] Send to any bank, open account, change PIN, voice in/out, budget plans & investment ideas
+- [x] Receipt upload with AI reading, expenses table, CSV export
+- [x] Remittances: live rates, converter, send abroad, receive details
+- [x] Invest: PSX, PMEX, savings certificates, prize bonds, T-bills, corporate + AI guidance
+- [x] Find communities/forums/directories and draft a post for each
+- [x] Cards+controls, QR, settings+statements+biometrics/location, loans (SBP), govt schemes, Islamic, insurance, gifts/donations, deals, blue accent, new font, 5-tab mobile bar
+- [ ] Android APK / iPhone app (blocked: web-only platform; install-to-home-screen offered)
+- [ ] Business banking dashboard
+- [ ] Employee/officer copilot
+- [ ] Workflow automation (account opening, KYC, disputes)
+- [ ] Compliance/admin dashboard (fraud/AML alerts)
+- [ ] Real logins and saved data (Lovable Cloud) instead of the in-browser demo
